@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+playwright-report/
+test-results/
+server/config_backup
+server/routes_backup
+server/models_backup
+server/db.js
